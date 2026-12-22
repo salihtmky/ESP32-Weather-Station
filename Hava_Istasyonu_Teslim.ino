@@ -16,9 +16,9 @@ const char* password = "";
 const char* botToken = "";
 const char* chatID = "";
 
-const char* gmailUser = "tumkayasalih219@gmail.com";
+const char* gmailUser = "";
 const char* gmailAppPassword = "";
-const char* emailReceiver = "tumkayasalih219@gmail.com";
+const char* emailReceiver = "";
 
 
 #define DHTPIN 4
